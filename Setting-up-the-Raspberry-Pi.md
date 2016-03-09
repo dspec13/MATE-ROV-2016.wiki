@@ -1,3 +1,3 @@
-![](http://i.imgur.com/zduPiz8.jpg)
+![](http://i.imgur.com/dGf9Hyb.jpg)
 
 Content coming soon
