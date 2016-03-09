@@ -8,6 +8,7 @@
 2. Run the installer. Unless you are an advanced user, you should install the Arduino Software IDE with default settings.
 
 3. Find and open the Arduino Software IDE to make sure it is working. The program should look like this:
+
 ![](http://i.imgur.com/nOERXbb.png)
 
 4. You may exit out of the program for now. We will be returning to it soon.
