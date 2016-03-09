@@ -1,3 +1,6 @@
+![](http://i.imgur.com/SIDj1NM.jpg)
+# The following tutorial will walk you through preparing the Arduino Slave. 
+
 ### 1. Downloading & Installing the Arduino Software IDE
 
 (If you already have the Arduino Software IDE installed, you may skip to step 2.)
