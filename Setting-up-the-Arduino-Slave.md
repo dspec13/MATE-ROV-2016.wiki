@@ -39,7 +39,7 @@
 1. Open the Arduino Software IDE and traverse to File->Sketchbook->sketchbook->Nanpy
 ![](http://i.imgur.com/PYg3OF5.png)
 
-2. Now if you haven't already, connect your arduino to your computer. In the Arduino Software IDE, go to Tools and make sure that the Board listed is the same as the Arduino Board you've connected. Then click on Port and select the port your Arduino is connected to. If you only have one arduino connected, you should only have one option.
+2. Now if you haven't already, connect your arduino to your computer. In the Arduino Software IDE, go to Tools and make sure that the Board listed is the same as the Arduino Board you've connected. Then click on Port and select the port your Arduino is connected to. (If you only have one arduino connected, you should only have one option.)
 ![](http://i.imgur.com/ulAGWH1.png)
 
 3. Finally, upload the code to the Arduino Board. Once it is uploaded, the Arduino is ready to be used as a slave for your raspberry pi.
